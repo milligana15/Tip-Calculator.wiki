@@ -6,5 +6,3 @@ HFR1 – Calculate Tip
 HFR2 - Split Bill
 * [FR4 – Calculate Split Bill](./Use-Case:-Split-Bill)
 
-HFR3 - Clear
-* [FR5 – Clear Fields](./Use-Case:-Clear-Fields)
